@@ -12,3 +12,6 @@ Backend services wordt geprogrammeerd in Java met Spring Boot MVC.
 Frontend wordt geprogrammeerd in Angular.
 
 ## Schetsen
+
+### Login scherm
+![](images/login.png)
