@@ -1,1 +1,3 @@
 ## Architectuur
+
+![](images/architecture.png)
