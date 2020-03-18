@@ -3,6 +3,6 @@
 ![](images/architecture.png)
 
 ## Deployment diagram
-![](images/Deployment Diagram.png)
+![](images/DeploymentDiagram.png)
 
 ## Component Diagram
