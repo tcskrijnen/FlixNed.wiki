@@ -14,4 +14,13 @@ Frontend wordt geprogrammeerd in Angular.
 ## Schetsen
 
 ### Login scherm
-![](images/login.png)
+![](images/loginscreen.png)
+
+### Registratie
+![](images/registratie.png)
+
+| Functie| Omschrijving|
+| --- | --- |
+| Registratie | Standaard form met email, naam en wachtwoord om in te loggen op de web applicatie. |
+| Abonnement keuze  | Keuze uit verschillende abonnementen, die bepalen o.a de kwaliteit van de video stream bepalen. |
+| Betaalmethoden | Keuze uit betaalmethodes.
