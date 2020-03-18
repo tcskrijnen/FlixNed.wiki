@@ -24,3 +24,37 @@ Frontend wordt geprogrammeerd in Angular.
 | Registratie | Standaard form met email, naam en wachtwoord om in te loggen op de web applicatie. |
 | Abonnement keuze  | Keuze uit verschillende abonnementen, die bepalen o.a de kwaliteit van de video stream bepalen. |
 | Betaalmethoden | Keuze uit betaalmethodes.
+
+### Hoofdscherm (na inloggen)
+![](images/hoofdscherm.png)
+
+| Functie| Omschrijving|
+| --- | --- |
+| Genres| Filteren op genres. |
+| Zoeken  | Zoeken naar films / tv series. |
+| Watchlist| Kijklijst |
+| Profiel | Openen van profielpagina gebruiken. 
+
+### Detail Scherm
+![](images/detailscherm.png)
+
+| Functie| Omschrijving|
+| --- | --- |
+| Informatie| Informatie van geselecteerde film / serie. |
+| Afspelen | Afspelen van media. |
+| Toevoegen aan kijklijst| Film / serie toevoegen aan kijklijst.
+
+### Profiel scherm
+![](images/profielscherm.png)
+
+| Functie| Omschrijving|
+| --- | --- |
+| Aanpassen informatie | Informatie van gebruiker aanpassen, inclusief aanpassen van abonnement type. |
+| Betaalmethoden aanpassen | Betaalmethoden managen.
+
+### Kijklijst
+![](images/kijklijst.png)
+
+ | Functie| Omschrijving|
+| --- | --- |
+| Kijklijst managen | Kijklijst managen van series en films. 
