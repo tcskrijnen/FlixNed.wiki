@@ -2,8 +2,6 @@
 
 ![](images/architecture.png)
 
-
-
 ## Deployment diagram
 ![](images/DeploymentDiagram.png)
 
