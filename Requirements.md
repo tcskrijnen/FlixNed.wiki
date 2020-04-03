@@ -1,0 +1,13 @@
+# Requirements
+
+| Requirements | Omschrijving|
+| --- | --- |
+| Gebruiker moet kunnen registreren | Standaard form met email, naam en wachtwoord om in te loggen op de web applicatie. |
+| Gebruiker heeft keuze uit verschillende abonnementen | abonnement bepaalt kwaliteit van de stream. |
+| Gebruiker heeft keuze uit verschillende betaalmethoden | o.a iDeal en Paypal. |
+| Gebruiker kan zijn account aanpassen | |
+| Gebruiker moet films en series kunnen zoeken. | Weergegeven in een lijst. |
+| Gebruiker moet films en series kunnen toevoegen aan een watchlist. | Gebruiker kan deze lijst later inzien. |
+| Gebruiker kan films en series streamen | kwaliteit hangt af van het gekozen abonnement van de gebruiker. |
+
+## Non-Functional Requirements
