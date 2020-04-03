@@ -9,5 +9,9 @@
 | Gebruiker moet films en series kunnen zoeken. | Weergegeven in een lijst. |
 | Gebruiker moet films en series kunnen toevoegen aan een watchlist. | Gebruiker kan deze lijst later inzien. |
 | Gebruiker kan films en series streamen | kwaliteit hangt af van het gekozen abonnement van de gebruiker. |
+| Medewerker kan inloggen | Met standaard loginnaam /code en wachtwoord. |
+| Medewerker kan gebruiker (s) beheren | o.a aanpassen gegevens en verwijderen. |
+| Medewerker kan content beheren | o.a toevoegen en verwijden van films / series |
+| Medewerker kan streaming service beheren | o.a inzien van huidige stream status en offline / online halen.
 
 ## Non-Functional Requirements
