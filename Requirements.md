@@ -1,6 +1,4 @@
-# Requirements
-
-| Requirements | Omschrijving|
+| Requirement | Omschrijving|
 | --- | --- |
 | Gebruiker moet kunnen registreren | Standaard form met email, naam en wachtwoord om in te loggen op de web applicatie. |
 | Gebruiker heeft keuze uit verschillende abonnementen | abonnement bepaalt kwaliteit van de stream. |
@@ -15,3 +13,6 @@
 | Medewerker kan streaming service beheren | o.a inzien van huidige stream status en offline / online halen.
 
 ## Non-Functional Requirements
+| Requirement | Omschrijving|
+| --- | --- |
+| Schaalbaarheid | Streaming service moet kunnen schalen op aanvraag van gebruikers. |
