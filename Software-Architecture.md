@@ -2,7 +2,49 @@
 
 ![](images/architecture.png)
 
+Flixned is opgedeelt in twee delen:
+
+###Frontend Specificaties
+- Angular op een node.js omgeving
+- 
+
+###Backend
+- Java Spring Boot
+- Microservices opgebouwd in Spring Cloud (Eureka)
+- 4 Microservices voor flixned functionaliteit
+- 2 Microservices voor service registratie (Eureka) en gateway/loadbalancer (zuul)
+
 ## Deployment diagram
 ![](images/DeploymentDiagram.png)
 
-## Component Diagram
+###Microservice 
+Functionaliteiten / verantwoordelijkheden per microservices
+
+- Registration Service (Eureka)
+   - Registratie van flixned services
+- Gateway
+    - Endpoint naar alle flixned services
+- User Service
+   - Retrieve User endpoint
+   - Registratie endpoint
+   - Profile endpoint
+   - User DB
+- Auth Service
+   - Login endpoint
+- Content Service
+    - Media handling (movie / series)
+    - User Playlist
+    - Content DB
+- Streaming Service
+    - Streaming Endpoint
+    - Stream DB
+
+
+### Communicatie Microservices
+
+Comunicatie doormiddel van RabbitMQ direct Exchanges.
+- Bij registratie wordt een message gestuurt met user ID naar de Content service voor het aanmaken van een nieuwe playlist.
+- Bij verwijderen van gebruiker wordt een message gestuurt met user ID naa de Content Service voor het verwijderen van de playlist.
+- 
+
+Auth Service gebruikt REST endpoint van User Service login afhandeling.
