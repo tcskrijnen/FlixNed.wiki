@@ -43,7 +43,7 @@ Functionaliteiten / verantwoordelijkheden per microservices
 
 Comunicatie doormiddel van RabbitMQ direct Exchanges.
 - Bij registratie wordt een message gestuurt met user ID naar de Content service voor het aanmaken van een nieuwe playlist.
-- Bij verwijderen van gebruiker wordt een message gestuurt met user ID naa de Content Service voor het verwijderen van de playlist.
+- Bij verwijderen van gebruiker wordt een message gestuurt met user ID naar de Content Service voor het verwijderen van de playlist.
 
 Auth Service gebruikt REST endpoint van User Service login afhandeling.
 
