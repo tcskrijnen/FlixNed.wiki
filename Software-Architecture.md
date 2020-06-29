@@ -4,11 +4,10 @@
 
 Flixned is opgedeelt in twee delen:
 
-###Frontend Specificaties
-- Angular op een node.js omgeving
-- 
+### Frontend Specificaties
+- Angular op een node.js omgeving.
 
-###Backend
+### Backend
 - Java Spring Boot
 - Microservices opgebouwd in Spring Cloud (Eureka)
 - 4 Microservices voor flixned functionaliteit
@@ -17,7 +16,7 @@ Flixned is opgedeelt in twee delen:
 ## Deployment diagram
 ![](images/DeploymentDiagram.png)
 
-###Microservice 
+### Microservice 
 Functionaliteiten / verantwoordelijkheden per microservices
 
 - Registration Service (Eureka)
@@ -45,6 +44,14 @@ Functionaliteiten / verantwoordelijkheden per microservices
 Comunicatie doormiddel van RabbitMQ direct Exchanges.
 - Bij registratie wordt een message gestuurt met user ID naar de Content service voor het aanmaken van een nieuwe playlist.
 - Bij verwijderen van gebruiker wordt een message gestuurt met user ID naa de Content Service voor het verwijderen van de playlist.
-- 
 
 Auth Service gebruikt REST endpoint van User Service login afhandeling.
+
+## Messaging 
+
+| Exchange | Queue | Key | Format |
+| --- | --- | --- | --- |
+| user-service-exchange | registerQueue | register | String |
+| user-service-exchange | registerQueue | delete | String |
+| content-service-exchange | newSerieQueue | newSerie | String (JSON) |
+| content-service-exchange | newMovieQueue | newMovie | String (JSON) |
