@@ -55,3 +55,11 @@ Auth Service gebruikt REST endpoint van User Service login afhandeling.
 | user-service-exchange | deleteQueue | delete | String |
 | content-service-exchange | newSerieQueue | newSerie | String (JSON) |
 | content-service-exchange | newMovieQueue | newMovie | String (JSON) |
+
+### Storage
+| Name | Type | Location | Purpose |
+| --- | --- | --- | --- |
+| Customer DB | MySQL | Google Cloud SQL | User database |
+| Content DB | MySQL | Google Cloud SQL | Movie, serie and playlist database |
+| Streaming DB | MySQL | Google Cloud SQL | Links to media content |
+| Cloud Storage | Blob | Google Cloud Storage | thumbnails and media content |
