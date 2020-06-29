@@ -2,10 +2,10 @@
 
 ![](images/architecture.png)
 
-Flixned is opgedeelt in twee delen:
+Flixned is opgedeelt in twee delen, de Frontend and de Backend.
 
 ### Frontend Specificaties
-- Angular op een node.js omgeving.
+- Angular app op een node.js omgeving.
 
 ### Backend
 - Java Spring Boot
@@ -52,6 +52,6 @@ Auth Service gebruikt REST endpoint van User Service login afhandeling.
 | Exchange | Queue | Key | Format |
 | --- | --- | --- | --- |
 | user-service-exchange | registerQueue | register | String |
-| user-service-exchange | registerQueue | delete | String |
+| user-service-exchange | deleteQueue | delete | String |
 | content-service-exchange | newSerieQueue | newSerie | String (JSON) |
 | content-service-exchange | newMovieQueue | newMovie | String (JSON) |
