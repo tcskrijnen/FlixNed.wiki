@@ -39,7 +39,7 @@ Functionaliteiten / verantwoordelijkheden per microservices
     - Stream DB
 
 
-### Communicatie Microservices
+## Communicatie Microservices
 
 Comunicatie doormiddel van RabbitMQ direct Exchanges.
 - Bij registratie wordt een message gestuurt met user ID naar de Content service voor het aanmaken van een nieuwe playlist.
@@ -47,7 +47,7 @@ Comunicatie doormiddel van RabbitMQ direct Exchanges.
 
 Auth Service gebruikt REST endpoint van User Service login afhandeling.
 
-## Messaging 
+### Messaging 
 
 | Exchange | Queue | Key | Format |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Auth Service gebruikt REST endpoint van User Service login afhandeling.
 | content-service-exchange | newSerieQueue | newSerie | String (JSON) |
 | content-service-exchange | newMovieQueue | newMovie | String (JSON) |
 
-### Storage
+## Storage
 | Name | Type | Location | Purpose |
 | --- | --- | --- | --- |
 | Customer DB | MySQL | Google Cloud SQL | User database |
